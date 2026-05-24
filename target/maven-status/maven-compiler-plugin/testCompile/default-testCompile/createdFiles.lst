@@ -1,0 +1,14 @@
+pages\ProductPage.class
+pages\LoginPage.class
+pages\CartPage.class
+stepDefinations\CartSteps.class
+stepDefinations\SignUpSteps.class
+stepDefinations\ProductSteps.class
+pages\ContactUsPage.class
+stepDefinations\LoginSteps.class
+stepDefinations\CheckoutSteps.class
+pages\CheckoutPage.class
+pages\SignUpPage.class
+hooks\Hooks.class
+runners\Runners.class
+stepDefinations\ContactUsSteps.class
