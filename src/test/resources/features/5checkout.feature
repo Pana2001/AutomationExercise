@@ -1,3 +1,4 @@
+@checkout
 Feature: Checkout Module
 
 Scenario: Proceed to checkout

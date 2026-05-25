@@ -1,3 +1,4 @@
+@cart
 Feature: Cart Module
 
 Scenario: Verify cart page access

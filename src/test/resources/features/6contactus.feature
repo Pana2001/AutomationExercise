@@ -1,3 +1,4 @@
+@contactus
 Feature: Contact Module 
 
 Scenario: Submit contact form with valid data 

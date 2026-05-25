@@ -33,10 +33,9 @@ public class CheckoutSteps extends BaseClass {
 
 	@Given("user is on checkout page")
 	public void user_is_on_checkout_page() {
-
-		driver = setup();
+		
 		cp = new CheckoutPage(driver);
-
+		cp.addProductsIntoCart();
 		cp.clickCheckout();
 	}
 
@@ -72,7 +71,7 @@ public class CheckoutSteps extends BaseClass {
 
 	@Given("user reviews order")
 	public void user_reviews_order() {
-
+		cp = new CheckoutPage(driver);
 		cp.reviewOrder();
 	}
 

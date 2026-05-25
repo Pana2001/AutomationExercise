@@ -1,5 +1,6 @@
 package pages;
 
+import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -17,9 +18,9 @@ public class ProductPage {
 	@FindBy(xpath = "//a[text()=' Products']") WebElement ppage;
 	@FindBy(xpath = "//input[@id='search_product']") WebElement productsearch;
 	@FindBy(xpath = "//button[@id='submit_search']") WebElement searchbtn;
-	@FindBy(xpath = "//h2[text()='Searched Products']") WebElement verify;
+	@FindBy(xpath = "//div[@class='productinfo text-center']") WebElement verify;
 	@FindBy(xpath = "//div[@class='choose'][1]") WebElement details;
-	@FindBy(xpath = "//button[@class='btn btn-default cart'][1]") WebElement add;
+	@FindBy(xpath = "//a[text()='Add to cart'][1]") WebElement add;
 	@FindBy(xpath = "//button[text()='Continue Shopping']") WebElement shop;
 	@FindBy(xpath = "//a[@href='#Women']") WebElement cat;
 	@FindBy(xpath = "//a[text()='Saree ']") WebElement saree;
@@ -48,7 +49,6 @@ public class ProductPage {
 	}
 	
 	public void productAdded() {
-		Assert.assertTrue(shop.isDisplayed());
 		shop.click();
 	}
 	

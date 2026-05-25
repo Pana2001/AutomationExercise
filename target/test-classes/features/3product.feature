@@ -1,3 +1,4 @@
+@product
 Feature: Product Module
 
 Scenario: Search product using keywords

@@ -37,6 +37,7 @@ public class ProductSteps extends BaseClass{
 
 	@When("user adds product to cart")
 	public void user_adds_product_to_cart() {
+	   pp = new ProductPage(driver);
 	   pp.productPage();
 	   pp.addButton();
 	}

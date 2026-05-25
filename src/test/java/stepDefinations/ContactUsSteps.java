@@ -11,7 +11,6 @@ public class ContactUsSteps extends BaseClass {
 	public void user_is_on_contact_us_page() {
 		driver = setup();
 		cp = new ContactUsPage(driver);
-		
 		cp.contactPage();
 	}
 
@@ -37,7 +36,7 @@ public class ContactUsSteps extends BaseClass {
 
 	@When("contact form is submitted")
 	public void contact_form_is_submitted() {
-		driver = setup();
+		
 		cp = new ContactUsPage(driver);
 		cp.contactPage();
 	}
@@ -49,7 +48,7 @@ public class ContactUsSteps extends BaseClass {
 
 	@Given("user is on contact page")
 	public void user_is_on_contact_page() {
-		driver = setup();
+
 		cp = new ContactUsPage(driver);
 		cp.contactPage();
 	}

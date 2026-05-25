@@ -22,7 +22,7 @@ public class LoginSteps extends BaseClass{
 
 	@When("user enters valid username and password")
 	public void user_enters_valid_username_and_password() {
-	    lp.validLogin("john126@gmail.com", "12345678");
+	    lp.validLogin("johnson@gmail.com", "John@123");
 	}
 
 	@When("clicks on login button")
@@ -50,8 +50,9 @@ public class LoginSteps extends BaseClass{
 	//Verify Logout functionality
 	@Given("user is logged in")
 	public void user_is_logged_in() {
+		lp= new LoginPage(driver);
 		lp.loginPage();
-		lp.validLogin("john126@gmail.com", "12345678");
+		lp.validLogin("johnson@gmail.com", "John@123");
 		lp.loginBtn();
 	}
 

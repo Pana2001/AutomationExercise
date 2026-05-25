@@ -43,7 +43,7 @@ public class ContactUsPage {
 	}
 
 	public void uploadFile() {
-		file.sendKeys("C:\\Users\\Admin\\Documents\\testfile.txt");
+		file.sendKeys("D:\\Wipro\\study material\\testfile.txt");
 	}
 
 	public void verifyFileUpload() {

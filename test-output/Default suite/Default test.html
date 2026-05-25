@@ -55,11 +55,11 @@ function toggleAllBoxes() {
 <body>
 <h2 align='center'>Default test</h2><table border='1' align="center">
 <tr>
-<td>Tests passed/Failed/Skipped:</td><td>10/13/0</td>
+<td>Tests passed/Failed/Skipped:</td><td>14/9/0</td>
 </tr><tr>
-<td>Started on:</td><td>Sun May 24 21:00:58 IST 2026</td>
+<td>Started on:</td><td>Mon May 25 20:15:17 IST 2026</td>
 </tr>
-<tr><td>Total time:</td><td>121 seconds (121985 ms)</td>
+<tr><td>Total time:</td><td>137 seconds (137531 ms)</td>
 </tr><tr>
 <td>Included groups:</td><td></td>
 </tr><tr>
@@ -76,64 +76,74 @@ function toggleAllBoxes() {
 <td><b>Instance</b></td>
 </tr>
 <tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Remove product from cart", "Cart Module"</td>
+<td><div><pre>java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at pages.CartPage.verifyRemoved(CartPage.java:62)
+	at stepDefinations.CartSteps.product_should_be_removed(CartSteps.java:49)
+	at ✽.product should be removed(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:17)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1612625071", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1612625071'><pre>java.lang.AssertionError: expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at org.testng.Assert.assertTrue(Assert.java:67)
+	at pages.CartPage.verifyRemoved(CartPage.java:62)
+	at stepDefinations.CartSteps.product_should_be_removed(CartSteps.java:49)
+	at ✽.product should be removed(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:17)
+</pre></div></td>
+<td>3</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "", "Checkout Module"</td>
 <td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CheckoutPage.enterAddress(String)&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CheckoutSteps.user_has_added_address_details(CheckoutSteps.java:70)
-	at ✽.user has added address details(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:16)
-</pre></div><a href='#' onClick='toggleBox("stack-trace179496658", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace179496658'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CheckoutPage.enterAddress(String)&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CheckoutSteps.user_has_added_address_details(CheckoutSteps.java:70)
-	at ✽.user has added address details(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:16)
+	at stepDefinations.CheckoutSteps.user_has_added_address_details(CheckoutSteps.java:69)
+	at ✽.user has added address details(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:17)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1738345448", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1738345448'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CheckoutPage.enterAddress(String)&quot; because &quot;this.cp&quot; is null
+	at stepDefinations.CheckoutSteps.user_has_added_address_details(CheckoutSteps.java:69)
+	at ✽.user has added address details(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:17)
 </pre></div></td>
 <td>0</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify success message", "Contact Module"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ContactUsPage.submitForm()&quot; because &quot;this.cp&quot; is null
+	at stepDefinations.ContactUsSteps.user_submits_contact_form(ContactUsSteps.java:34)
+	at ✽.user submits contact form(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:11)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1526901124", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1526901124'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ContactUsPage.submitForm()&quot; because &quot;this.cp&quot; is null
+	at stepDefinations.ContactUsSteps.user_submits_contact_form(ContactUsSteps.java:34)
+	at ✽.user submits contact form(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:11)
+</pre></div></td>
+<td>0</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update product quantity", "Cart Module"</td>
+<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CartPage.updateQty()&quot; because &quot;this.cp&quot; is null
+	at stepDefinations.CartSteps.user_updates_product_quantity(CartSteps.java:27)
+	at ✽.user updates product quantity(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:11)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1122863578", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1122863578'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CartPage.updateQty()&quot; because &quot;this.cp&quot; is null
+	at stepDefinations.CartSteps.user_updates_product_quantity(CartSteps.java:27)
+	at ✽.user updates product quantity(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:11)
+</pre></div></td>
+<td>1</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Proceed to checkout", "Checkout Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.LoginPage.loginPage()&quot; because &quot;this.lp&quot; is null
-	at stepDefinations.LoginSteps.user_is_logged_in(LoginSteps.java:53)
-	at ✽.user is logged in(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:4)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1215795615", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1215795615'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.LoginPage.loginPage()&quot; because &quot;this.lp&quot; is null
-	at stepDefinations.LoginSteps.user_is_logged_in(LoginSteps.java:53)
-	at ✽.user is logged in(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:4)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Remove product from cart", "Cart Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CartPage.addProduct()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CartSteps.user_added_product_to_cart(CartSteps.java:37)
-	at ✽.user added product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:14)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1593749783", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1593749783'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CartPage.addProduct()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CartSteps.user_added_product_to_cart(CartSteps.java:37)
-	at ✽.user added product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:14)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Logout functionality", "Login Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.LoginPage.loginPage()&quot; because &quot;this.lp&quot; is null
-	at stepDefinations.LoginSteps.user_is_logged_in(LoginSteps.java:53)
-	at ✽.user is logged in(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:16)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1280378749", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1280378749'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.LoginPage.loginPage()&quot; because &quot;this.lp&quot; is null
-	at stepDefinations.LoginSteps.user_is_logged_in(LoginSteps.java:53)
-	at ✽.user is logged in(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:16)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify product details", "Product Module"</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h2[text()=&apos;Searched Products&apos;]&quot;}
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//a[contains(text(),&apos;Add to cart&apos;)])[1]&quot;}
   (Session info: chrome=148.0.7778.179)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//h2[text()=&apos;Searched Products&apos;]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=(//a[contains(text(),&apos;Add to cart&apos;)])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -147,20 +157,20 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
-	at pages.ProductPage.verifyProduct(ProductPage.java:39)
-	at stepDefinations.ProductSteps.product_information_should_be_displayed(ProductSteps.java:35)
-	at ✽.product information should be displayed(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:11)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1868366224", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1868366224'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h2[text()=&apos;Searched Products&apos;]&quot;}
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at pages.CheckoutPage.addProductsIntoCart(CheckoutPage.java:28)
+	at stepDefinations.CheckoutSteps.user_adds_products_into_cart(CheckoutSteps.java:19)
+	at ✽.user adds products into cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:6)
+</pre></div><a href='#' onClick='toggleBox("stack-trace971324399", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace971324399'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//a[contains(text(),&apos;Add to cart&apos;)])[1]&quot;}
   (Session info: chrome=148.0.7778.179)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//h2[text()=&apos;Searched Products&apos;]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=(//a[contains(text(),&apos;Add to cart&apos;)])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -174,12 +184,12 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
-	at pages.ProductPage.verifyProduct(ProductPage.java:39)
-	at stepDefinations.ProductSteps.product_information_should_be_displayed(ProductSteps.java:35)
-	at ✽.product information should be displayed(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:11)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
+	at pages.CheckoutPage.addProductsIntoCart(CheckoutPage.java:28)
+	at stepDefinations.CheckoutSteps.user_adds_products_into_cart(CheckoutSteps.java:19)
+	at ✽.user adds products into cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:6)
 </pre></div></td>
-<td>13</td>
+<td>12</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with valid credentials", "Login Module"</td>
@@ -189,9 +199,9 @@ For documentation on this error, please visit: https://www.selenium.dev/document
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//input[@data-qa=&apos;login-email&apos;]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//input[@data-qa=&apos;login-email&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -206,19 +216,19 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
 	at jdk.proxy2/jdk.proxy2.$Proxy22.sendKeys(Unknown Source)
-	at pages.LoginPage.validLogin(LoginPage.java:29)
+	at pages.LoginPage.validLogin(LoginPage.java:30)
 	at stepDefinations.LoginSteps.user_enters_valid_username_and_password(LoginSteps.java:25)
-	at ✽.user enters valid username and password(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:5)
-</pre></div><a href='#' onClick='toggleBox("stack-trace370356001", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace370356001'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@data-qa=&apos;login-email&apos;]&quot;}
+	at ✽.user enters valid username and password(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:6)
+</pre></div><a href='#' onClick='toggleBox("stack-trace138010466", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace138010466'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//input[@data-qa=&apos;login-email&apos;]&quot;}
   (Session info: chrome=148.0.7778.179)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//input[@data-qa=&apos;login-email&apos;]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//input[@data-qa=&apos;login-email&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -233,47 +243,23 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
 	at jdk.proxy2/jdk.proxy2.$Proxy22.sendKeys(Unknown Source)
-	at pages.LoginPage.validLogin(LoginPage.java:29)
+	at pages.LoginPage.validLogin(LoginPage.java:30)
 	at stepDefinations.LoginSteps.user_enters_valid_username_and_password(LoginSteps.java:25)
-	at ✽.user enters valid username and password(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:5)
+	at ✽.user enters valid username and password(file:///D:/SDET/AutomationExercise/src/test/resources/features/2login.feature:6)
 </pre></div></td>
 <td>12</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Place order successfully", "Checkout Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CheckoutPage.reviewOrder()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CheckoutSteps.user_reviews_order(CheckoutSteps.java:76)
-	at ✽.user reviews order(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:21)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1296316112", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1296316112'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.CheckoutPage.reviewOrder()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.CheckoutSteps.user_reviews_order(CheckoutSteps.java:76)
-	at ✽.user reviews order(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:21)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify success message", "Contact Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ContactUsPage.submitForm()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.ContactUsSteps.user_submits_contact_form(ContactUsSteps.java:35)
-	at ✽.user submits contact form(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:10)
-</pre></div><a href='#' onClick='toggleBox("stack-trace487964833", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace487964833'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ContactUsPage.submitForm()&quot; because &quot;this.cp&quot; is null
-	at stepDefinations.ContactUsSteps.user_submits_contact_form(ContactUsSteps.java:35)
-	at ✽.user submits contact form(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:10)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add product to cart", "Product Module"</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;btn btn-default cart&apos;][1]&quot;}
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h2[text()=&apos;Review Your Order&apos;]&quot;}
   (Session info: chrome=148.0.7778.179)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//button[@class=&apos;btn btn-default cart&apos;][1]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//h2[text()=&apos;Review Your Order&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -287,20 +273,20 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ProductPage.addButton(ProductPage.java:47)
-	at stepDefinations.ProductSteps.user_adds_product_to_cart(ProductSteps.java:41)
-	at ✽.user adds product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:15)
-</pre></div><a href='#' onClick='toggleBox("stack-trace416355623", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace416355623'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//button[@class=&apos;btn btn-default cart&apos;][1]&quot;}
+	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
+	at pages.CheckoutPage.reviewOrder(CheckoutPage.java:49)
+	at stepDefinations.CheckoutSteps.user_reviews_order(CheckoutSteps.java:75)
+	at ✽.user reviews order(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:22)
+</pre></div><a href='#' onClick='toggleBox("stack-trace647111342", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace647111342'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//h2[text()=&apos;Review Your Order&apos;]&quot;}
   (Session info: chrome=148.0.7778.179)
 For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=xpath, value=//button[@class=&apos;btn btn-default cart&apos;][1]}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//h2[text()=&apos;Review Your Order&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -314,150 +300,24 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
 	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
 	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ProductPage.addButton(ProductPage.java:47)
-	at stepDefinations.ProductSteps.user_adds_product_to_cart(ProductSteps.java:41)
-	at ✽.user adds product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:15)
-</pre></div></td>
-<td>14</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Upload file in contact form", "Contact Module"</td>
-<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a href=&quot;/contact_us&quot;&gt;...&lt;/a&gt; is not clickable at point (481, 100). Other element would receive the click: &lt;div class=&quot;modal-header&quot;&gt;...&lt;/div&gt;
-  (Session info: chrome=148.0.7778.179)
-Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, clickElement {id=f.261E29889B96BFCBE96E9AA24BB77882.d.BCC4838618A8097270D7B28C0032BDD5.e.3279}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (1b19852d76855610e46744afd8f326e7)] -&gt; xpath: //a[text()=&apos; Contact us&apos;]]
-Session ID: 1b19852d76855610e46744afd8f326e7
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ContactUsPage.contactPage(ContactUsPage.java:26)
-	at stepDefinations.ContactUsSteps.user_is_on_contact_page(ContactUsSteps.java:54)
-	at ✽.user is on contact page(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:15)
-</pre></div><a href='#' onClick='toggleBox("stack-trace307046074", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace307046074'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a href=&quot;/contact_us&quot;&gt;...&lt;/a&gt; is not clickable at point (481, 100). Other element would receive the click: &lt;div class=&quot;modal-header&quot;&gt;...&lt;/div&gt;
-  (Session info: chrome=148.0.7778.179)
-Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, clickElement {id=f.261E29889B96BFCBE96E9AA24BB77882.d.BCC4838618A8097270D7B28C0032BDD5.e.3279}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (1b19852d76855610e46744afd8f326e7)] -&gt; xpath: //a[text()=&apos; Contact us&apos;]]
-Session ID: 1b19852d76855610e46744afd8f326e7
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ContactUsPage.contactPage(ContactUsPage.java:26)
-	at stepDefinations.ContactUsSteps.user_is_on_contact_page(ContactUsSteps.java:54)
-	at ✽.user is on contact page(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:15)
-</pre></div></td>
-<td>1</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Update product quantity", "Cart Module"</td>
-<td><div><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ProductPage.productPage()&quot; because &quot;this.pp&quot; is null
-	at stepDefinations.ProductSteps.user_adds_product_to_cart(ProductSteps.java:40)
-	at ✽.user adds product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:9)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1388979794", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1388979794'><pre>java.lang.NullPointerException: Cannot invoke &quot;pages.ProductPage.productPage()&quot; because &quot;this.pp&quot; is null
-	at stepDefinations.ProductSteps.user_adds_product_to_cart(ProductSteps.java:40)
-	at ✽.user adds product to cart(file:///D:/SDET/AutomationExercise/src/test/resources/features/4cart.feature:9)
-</pre></div></td>
-<td>0</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Enter address details", "Checkout Module"</td>
-<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;*[name=&apos;message&apos;]&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=name, value=message}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.sendKeys(Unknown Source)
-	at pages.CheckoutPage.enterAddress(CheckoutPage.java:41)
-	at stepDefinations.CheckoutSteps.user_enters_address(CheckoutSteps.java:46)
-	at ✽.user enters address(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:11)
-</pre></div><a href='#' onClick='toggleBox("stack-trace817994751", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace817994751'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;*[name=&apos;message&apos;]&quot;}
-  (Session info: chrome=148.0.7778.179)
-For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
-Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
-Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, findElement {using=name, value=message}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Session ID: 1b19852d76855610e46744afd8f326e7
-	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
-	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
-	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
-	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
-	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
-	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:67)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
-	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
-	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
-	at jdk.proxy2/jdk.proxy2.$Proxy22.sendKeys(Unknown Source)
-	at pages.CheckoutPage.enterAddress(CheckoutPage.java:41)
-	at stepDefinations.CheckoutSteps.user_enters_address(CheckoutSteps.java:46)
-	at ✽.user enters address(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:11)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
+	at pages.CheckoutPage.reviewOrder(CheckoutPage.java:49)
+	at stepDefinations.CheckoutSteps.user_reviews_order(CheckoutSteps.java:75)
+	at ✽.user reviews order(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:22)
 </pre></div></td>
 <td>10</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Submit contact form with valid data", "Contact Module"</td>
-<td><div><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a href=&quot;/contact_us&quot;&gt;...&lt;/a&gt; is not clickable at point (481, 100). Other element would receive the click: &lt;div class=&quot;modal-header&quot;&gt;...&lt;/div&gt;
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Enter address details", "Checkout Module"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//a[contains(text(),&apos;Add to cart&apos;)])[1]&quot;}
   (Session info: chrome=148.0.7778.179)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, clickElement {id=f.261E29889B96BFCBE96E9AA24BB77882.d.BCC4838618A8097270D7B28C0032BDD5.e.3279}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (1b19852d76855610e46744afd8f326e7)] -&gt; xpath: //a[text()=&apos; Contact us&apos;]]
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=(//a[contains(text(),&apos;Add to cart&apos;)])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -465,25 +325,26 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
 	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ContactUsPage.contactPage(ContactUsPage.java:26)
-	at stepDefinations.ContactUsSteps.user_is_on_contact_us_page(ContactUsSteps.java:15)
-	at ✽.user is on contact us page(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:4)
-</pre></div><a href='#' onClick='toggleBox("stack-trace1951783627", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
-<div class='stack-trace' id='stack-trace1951783627'><pre>org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element &lt;a href=&quot;/contact_us&quot;&gt;...&lt;/a&gt; is not clickable at point (481, 100). Other element would receive the click: &lt;div class=&quot;modal-header&quot;&gt;...&lt;/div&gt;
+	at pages.CheckoutPage.addProductsIntoCart(CheckoutPage.java:28)
+	at stepDefinations.CheckoutSteps.user_is_on_checkout_page(CheckoutSteps.java:38)
+	at ✽.user is on checkout page(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:11)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2139788372", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2139788372'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;(//a[contains(text(),&apos;Add to cart&apos;)])[1]&quot;}
   (Session info: chrome=148.0.7778.179)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
 Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
 System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [1b19852d76855610e46744afd8f326e7, clickElement {id=f.261E29889B96BFCBE96E9AA24BB77882.d.BCC4838618A8097270D7B28C0032BDD5.e.3279}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51842}, goog:processID: 13384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51842/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (1b19852d76855610e46744afd8f326e7)] -&gt; xpath: //a[text()=&apos; Contact us&apos;]]
-Session ID: 1b19852d76855610e46744afd8f326e7
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=(//a[contains(text(),&apos;Add to cart&apos;)])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
 	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
@@ -491,17 +352,76 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
 	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
-	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
 	at jdk.proxy2/jdk.proxy2.$Proxy22.click(Unknown Source)
-	at pages.ContactUsPage.contactPage(ContactUsPage.java:26)
-	at stepDefinations.ContactUsSteps.user_is_on_contact_us_page(ContactUsSteps.java:15)
-	at ✽.user is on contact us page(file:///D:/SDET/AutomationExercise/src/test/resources/features/6contactus.feature:4)
+	at pages.CheckoutPage.addProductsIntoCart(CheckoutPage.java:28)
+	at stepDefinations.CheckoutSteps.user_is_on_checkout_page(CheckoutSteps.java:38)
+	at ✽.user is on checkout page(file:///D:/SDET/AutomationExercise/src/test/resources/features/5checkout.feature:11)
 </pre></div></td>
-<td>1</td>
+<td>10</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify product details", "Product Module"</td>
+<td><div><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;productinfo text-center&apos;]&quot;}
+  (Session info: chrome=148.0.7778.179)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//div[@class=&apos;productinfo text-center&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
+	at pages.ProductPage.verifyProduct(ProductPage.java:40)
+	at stepDefinations.ProductSteps.product_information_should_be_displayed(ProductSteps.java:35)
+	at ✽.product information should be displayed(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:12)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1089280002", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1089280002'><pre>org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//div[@class=&apos;productinfo text-center&apos;]&quot;}
+  (Session info: chrome=148.0.7778.179)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: &apos;4.44.0&apos;, revision: &apos;da2039b&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.11&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7d9b4902c14f26b295d15defcbb2f70b, findElement {using=xpath, value=//div[@class=&apos;productinfo text-center&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\DELL\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59385}, goog:processID: 7252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59385/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d9b4902c14f26b295d15defcbb2f70b
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:224)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:600)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:421)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:415)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy22.isDisplayed(Unknown Source)
+	at pages.ProductPage.verifyProduct(ProductPage.java:40)
+	at stepDefinations.ProductSteps.product_information_should_be_displayed(ProductSteps.java:35)
+	at ✽.product information should be displayed(file:///D:/SDET/AutomationExercise/src/test/resources/features/3product.feature:12)
+</pre></div></td>
+<td>12</td>
 <td>runners.Runners@2de23121</td></tr>
 </table><p>
 <table width='100%' border='1' class='invocation-passed'>
@@ -513,9 +433,19 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 <td><b>Instance</b></td>
 </tr>
 <tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cart page access", "Cart Module"</td>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Add product to cart", "Product Module"</td>
 <td></td>
-<td>5</td>
+<td>4</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Submit contact form with valid data", "Contact Module"</td>
+<td></td>
+<td>3</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Logout functionality", "Login Module"</td>
+<td></td>
+<td>3</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Register user with existing email", "Signup Module"</td>
@@ -523,9 +453,24 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 <td>2</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Upload file in contact form", "Contact Module"</td>
+<td></td>
+<td>1</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Register user with valid details", "Signup Module"</td>
 <td></td>
 <td>31</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify product category filtering", "Product Module"</td>
+<td></td>
+<td>3</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify total amount", "Cart Module"</td>
+<td></td>
+<td>2</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify login error messages", "Login Module"</td>
@@ -533,34 +478,29 @@ Session ID: 1b19852d76855610e46744afd8f326e7
 <td>1</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search product using keywords", "Product Module"</td>
-<td></td>
-<td>4</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify total amount", "Cart Module"</td>
-<td></td>
-<td>3</td>
-<td>runners.Runners@2de23121</td></tr>
-<tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify validation message", "Signup Module"</td>
 <td></td>
 <td>1</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid credentials", "Login Module"</td>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Search product using keywords", "Product Module"</td>
 <td></td>
-<td>4</td>
+<td>3</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
-<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify product category filtering", "Product Module"</td>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify cart page access", "Cart Module"</td>
 <td></td>
 <td>5</td>
 <td>runners.Runners@2de23121</td></tr>
 <tr>
 <td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify successful account creation", "Signup Module"</td>
 <td></td>
-<td>6</td>
+<td>5</td>
+<td>runners.Runners@2de23121</td></tr>
+<tr>
+<td title='runners.Runners.runScenario()'><b>runScenario</b><br>Test class: runners.Runners<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Login with invalid credentials", "Login Module"</td>
+<td></td>
+<td>3</td>
 <td>runners.Runners@2de23121</td></tr>
 </table><p>
 </body>

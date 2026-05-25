@@ -21,12 +21,12 @@ public class SignUpSteps extends BaseClass{
 
 	@When("user enters name")
 	public void user_enters_name() {
-	    sp.enterName("John");
+	    sp.enterName("Johnson");
 	}
 
 	@When("enters email")
 	public void enters_email() {
-	    sp.enterEmail("John"+System.currentTimeMillis()+"@gmail.com");
+	    sp.enterEmail("johnson@gmail");
 	}
 
 	@When("clicks on register button")
@@ -42,8 +42,8 @@ public class SignUpSteps extends BaseClass{
 	//Register using existing email
 	@When("user enters existing email")
 	public void user_enters_existing_email() {
-		sp.enterName("John");
-	    sp.enterEmail("john@gmail.com");
+		sp.enterName("Johnson");
+	    sp.enterEmail("johnson@gmail.com");
 	}
 
 	@Then("user gets email existed messsage")
@@ -72,8 +72,8 @@ public class SignUpSteps extends BaseClass{
 	//Verify successful account creation
 	@When("user clicks on signup button entering name and email")
 	public void user_clicks_on_signup_button_entering_name_and_email() {
-	   sp.enterName("John");
-	   sp.enterEmail("john"+System.currentTimeMillis()+"@gmail.com");
+	   sp.enterName("Johnson");
+	   sp.enterEmail("johnson"+System.currentTimeMillis()+"@gmail.com");
 	   sp.registerBtn();
 	}
 

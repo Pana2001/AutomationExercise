@@ -34,6 +34,7 @@ public void updated_quantity_should_be_displayed() {
 
 @Given("user added product to cart")
 public void user_added_product_to_cart() {
+	cp= new CartPage(driver);
 	cp.addProduct();
 	cp.cartPage();
 }
@@ -50,7 +51,7 @@ public void product_should_be_removed() {
 
 @Given("user adds products to cart")
 public void user_adds_products_to_cart() {
-	driver = setup();
+	
 	cp = new CartPage(driver);
 	cp.addProduct();
 }
